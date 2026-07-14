@@ -1,0 +1,14 @@
+E:\Packyatra\PackersAnmoversMobileApp\backend\backend\obj\Release\net9.0\PubTmp\Out\MoveIt.exe
+E:\Packyatra\PackersAnmoversMobileApp\backend\backend\obj\Release\net9.0\PubTmp\Out\nuget.config
+E:\Packyatra\PackersAnmoversMobileApp\backend\backend\obj\Release\net9.0\PubTmp\Out\appsettings.Development.json
+E:\Packyatra\PackersAnmoversMobileApp\backend\backend\obj\Release\net9.0\PubTmp\Out\appsettings.json
+E:\Packyatra\PackersAnmoversMobileApp\backend\backend\obj\Release\net9.0\PubTmp\Out\MoveIt.dll
+E:\Packyatra\PackersAnmoversMobileApp\backend\backend\obj\Release\net9.0\PubTmp\Out\MoveIt.deps.json
+E:\Packyatra\PackersAnmoversMobileApp\backend\backend\obj\Release\net9.0\PubTmp\Out\MoveIt.runtimeconfig.json
+E:\Packyatra\PackersAnmoversMobileApp\backend\backend\obj\Release\net9.0\PubTmp\Out\MoveIt.pdb
+E:\Packyatra\PackersAnmoversMobileApp\backend\backend\obj\Release\net9.0\PubTmp\Out\Microsoft.AspNetCore.OpenApi.dll
+E:\Packyatra\PackersAnmoversMobileApp\backend\backend\obj\Release\net9.0\PubTmp\Out\Microsoft.OpenApi.dll
+E:\Packyatra\PackersAnmoversMobileApp\backend\backend\obj\Release\net9.0\PubTmp\Out\SixLabors.ImageSharp.dll
+E:\Packyatra\PackersAnmoversMobileApp\backend\backend\obj\Release\net9.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+E:\Packyatra\PackersAnmoversMobileApp\backend\backend\obj\Release\net9.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Packyatra\PackersAnmoversMobileApp\backend\backend\obj\Release\net9.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll

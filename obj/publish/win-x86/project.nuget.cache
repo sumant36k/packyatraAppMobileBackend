@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "dgSpecHash": "l0z9xKOa6aQ=",
+  "success": true,
+  "projectFilePath": "E:\\Packyatra\\PackersAnmoversMobileApp\\PackersAnmoversMobileApp\\backend\\backend\\MoveIt.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sumant\\.nuget\\packages\\dapper\\2.1.79\\dapper.2.1.79.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.12\\microsoft.aspnetcore.openapi.9.0.12.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\runtime.win-arm64.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-arm64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\runtime.win-x64.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-x64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\runtime.win-x86.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-x86.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\sixlabors.imagesharp\\3.1.6\\sixlabors.imagesharp.3.1.6.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\swashbuckle.aspnetcore\\6.6.2\\swashbuckle.aspnetcore.6.6.2.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.6.2\\swashbuckle.aspnetcore.swagger.6.6.2.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.6.2\\swashbuckle.aspnetcore.swaggergen.6.6.2.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\10.2.3\\swashbuckle.aspnetcore.swaggerui.10.2.3.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\system.data.sqlclient\\4.9.1\\system.data.sqlclient.4.9.1.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x86\\9.0.17\\microsoft.netcore.app.runtime.win-x86.9.0.17.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x86\\9.0.17\\microsoft.windowsdesktop.app.runtime.win-x86.9.0.17.nupkg.sha512",
+    "C:\\Users\\Sumant\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x86\\9.0.17\\microsoft.aspnetcore.app.runtime.win-x86.9.0.17.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'SixLabors.ImageSharp' 3.1.6 has a known high severity vulnerability, https://github.com/advisories/GHSA-2cmq-823j-5qj8",
+      "projectPath": "E:\\Packyatra\\PackersAnmoversMobileApp\\PackersAnmoversMobileApp\\backend\\backend\\MoveIt.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\Packyatra\\PackersAnmoversMobileApp\\PackersAnmoversMobileApp\\backend\\backend\\MoveIt.csproj",
+      "libraryId": "SixLabors.ImageSharp",
+      "targetGraphs": [
+        "net9.0",
+        "net9.0/win-x86"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'SixLabors.ImageSharp' 3.1.6 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-rxmq-m78w-7wmc",
+      "projectPath": "E:\\Packyatra\\PackersAnmoversMobileApp\\PackersAnmoversMobileApp\\backend\\backend\\MoveIt.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\Packyatra\\PackersAnmoversMobileApp\\PackersAnmoversMobileApp\\backend\\backend\\MoveIt.csproj",
+      "libraryId": "SixLabors.ImageSharp",
+      "targetGraphs": [
+        "net9.0",
+        "net9.0/win-x86"
+      ]
+    }
+  ]
+}
